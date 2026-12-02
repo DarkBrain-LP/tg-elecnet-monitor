@@ -1,0 +1,13 @@
+slprj/
+*.slxc
+codegen/
+sccprj/
+
+*.asv
+*.autosave
+*.bak
+*.slx.r20*
+
+*.mex*
+
+*.mat
