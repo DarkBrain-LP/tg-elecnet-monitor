@@ -1,12 +1,16 @@
-time = 0:0.001:5;
+time = 0:0.001:40;
 amps = 311 * ones(size(time));
 
 % the scenario events
 % start_time end_time voltage_amp
-events = [  1.0 1.5 0   % coupure
-            1.6 1.7 0   % rebond
-            3.0 3.5 404 % surtention
-            4.0 4.2 218];% creux
+events = [  %1.0     1.5     0   % coupure
+            %1.6     1.7     0   % rebond
+            10.0    10.5    404 % surtention
+            17      17.5    218 % creux tolérable
+            18      20      218   % creux intolérable
+            24      24.2    0   % coupure
+            24.3    28      264 % creux 85%
+            ];
 
 for idx = 1:size(events, 1)
     start_t = events(idx, 1);
