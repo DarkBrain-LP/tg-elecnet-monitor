@@ -19,3 +19,10 @@ end
 voltage_scenario = timeseries(amps, time);
 
 plot(time, amps)
+
+%% SUPERVISOR INIT
+T_STAB = 3; % tps au bout duquel le sys est considéré stable
+T_SURT = 0.05; % idem pour la surtention
+T_CREUX = 1;
+T_SEQ = 2;
+N = 3;
